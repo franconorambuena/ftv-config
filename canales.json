@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "youtube": [
     {
       "nombre": "TVN",
@@ -16,10 +16,6 @@
     {
       "nombre": "Canal 13",
       "url": "https://www.youtube.com/@canal13cl/live"
-    },
-    {
-      "nombre": "Abajo'e la Línea YT",
-      "url": "https://www.youtube.com/@abajoelalineatv/live"
     }
   ],
   "web": [
