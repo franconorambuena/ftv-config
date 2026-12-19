@@ -1,6 +1,22 @@
 {
-  "version": 2,
+  "version": 3,
   "youtube": [
+    {
+      "nombre": "TVN",
+      "url": "https://www.youtube.com/@TVNChile/live"
+    },
+    {
+      "nombre": "Mega",
+      "url": "https://www.youtube.com/@MegaOficial/live"
+    },
+    {
+      "nombre": "CHV",
+      "url": "https://www.youtube.com/@chilevision/live"
+    },
+    {
+      "nombre": "Canal 13",
+      "url": "https://www.youtube.com/@canal13cl/live"
+    },
     {
       "nombre": "Abajo'e la Línea YT",
       "url": "https://www.youtube.com/@abajoelalineatv/live"
