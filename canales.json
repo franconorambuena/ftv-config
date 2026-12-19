@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "youtube": [
+    {
+      "nombre": "Abajo'e la Línea YT",
+      "url": "https://www.youtube.com/@abajoelalineatv/live"
+    }
+  ],
+  "web": [
+    {
+      "nombre": "Contivisión",
+      "url": "https://rudo.video/live/cm",
+      "referer": "https://www.contivision.cl/"
+    },
+    {
+      "nombre": "Abajo'e la Línea TV",
+      "url": "https://abajoelalinea.cl/#envivo",
+      "referer": "https://abajoelalinea.cl/"
+    }
+  ],
+  "m3u8": [
+    {
+      "nombre": "Señal HLS Prueba",
+      "url": "https://ejemplo.cl/live/master.m3u8",
+      "referer": "https://ejemplo.cl/"
+    }
+  ]
+}
