@@ -70,6 +70,91 @@
     {
       "nombre": "Contivision",
       "url": "https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "ADA TV",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8"
+    },
+    {
+      "nombre": "Caldera Vision",
+      "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8"
+    },
+    {
+      "nombre": "DHC TV",
+      "url": "https://v2.tustreaming.cl/dchtv/index.m3u8"
+    },
+    {
+      "nombre": "El 3 de Conce",
+      "url": "https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8"
+    },
+    {
+      "nombre": "El Canal Feliz",
+      "url": "http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8"
+    },
+    {
+      "nombre": "Emocion TV",
+      "url": "https://v1.tustreaming.cl/emociontv/index.m3u8"
+    },
+    {
+      "nombre": "EnerGeek FAN",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
+    },
+    {
+      "nombre": "EPA! TV",
+      "url": "https://v4.tustreaming.cl/edusauriotv/index.m3u8"
+    },
+    {
+      "nombre": "SuperSonikaTV",
+      "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "FM Plus TV",
+      "url": "https://v2.tustreaming.cl/fmplus/index.m3u8"
+    },
+    {
+      "nombre": "Frecuencia 7 TV",
+      "url": "https://v2.tustreaming.cl/frecuencia7/index.m3u8"
+    },
+    {
+      "nombre": "FunBox",
+      "url": "http://186.148.196.100:8000/play/a00d"
+    },
+    {
+      "nombre": "La Clave",
+      "url": "https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "La Granja TV",
+      "url": "https://oracle.streaminghd.cl/8126/8126/playlist.m3u8"
+    },
+    {
+      "nombre": "La Melinkana TV",
+      "url": "https://v1.tustreaming.cl/melinkana/index.m3u8"
+    },
+    {
+      "nombre": "La Nuestra",
+      "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "La Popular TV",
+      "url": "https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8"
+    },
+    {
+      "nombre": "ID Latin America",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8"
+    },
+    {
+      "nombre": "Crimen & Historia",
+      "url": "https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8"
+    },
+    {
+      "nombre": "Space",
+      "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8"
+    },
+    {
+      "nombre": "History",
+      "url": "https://cdnbarinas.tvzamora.com/history2/index.m3u8"
     }
   ]
 }
+
