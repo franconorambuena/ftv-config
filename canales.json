@@ -31,13 +31,45 @@
       "nombre": "Abajo'e la Línea TV",
       "url": "https://abajoelalinea.cl/#envivo",
       "referer": "https://abajoelalinea.cl/"
+    },
+    {
+      "nombre": "Canal 30 Loncomilla",
+      "url": "https://tv.tustreaming.cl/player.php?id=canal30loncomilla",
+      "referer": "https://canal30.cl/"
     }
   ],
   "m3u8": [
     {
-      "nombre": "Señal HLS Prueba",
-      "url": "https://ejemplo.cl/live/master.m3u8",
-      "referer": "https://ejemplo.cl/"
+      "nombre": "AGRICULTURA TV",
+      "url": "https://unlimited2-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "Antofagasta TV",
+      "url": "https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "Canal Local Quillota",
+      "url": "https://v2.tustreaming.cl/canallocalcl/index.m3u8"
+    },
+    {
+      "nombre": "TVN Chile",
+      "url": "https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8"
+    },
+    {
+      "nombre": "Mega",
+      "url": "https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "CHV",
+      "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "Canal 13",
+      "url": "https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8"
+    },
+    {
+      "nombre": "Contivision",
+      "url": "https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8"
     }
   ]
 }
