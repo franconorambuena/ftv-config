@@ -1,5 +1,4 @@
 {
-  "version": 4,
   "youtube": [
     {
       "nombre": "TVN",
@@ -16,6 +15,10 @@
     {
       "nombre": "Canal 13",
       "url": "https://www.youtube.com/@canal13cl/live"
+    },
+    {
+      "nombre": "Cronica TV",
+      "url": "https://www.youtube.com/@cronicatv/streams"
     }
   ],
   "web": [
