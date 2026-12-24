@@ -12,10 +12,9 @@ Repositorio de configuración remota y versiones compiladas (**APK**) de **FTV**
 
 | Versión | Fecha | Archivo / Enlace | Cambios principales |
 | :--- | :--- | :--- | :--- |
-| **v1.0.0** | 2026-12-24 | [FTV-v1.0.0.apk](../../releases/latest) | Versión inicial con menú D-Pad, caché local, categoría Facebook Live y ticker RSS de Cooperativa (20 titulares). |
-| *v1.0.1* | *YYYY-MM-DD* | *[FTV-v1.0.1.apk](../../releases/tag/v1.0.1)* | *Ejemplo: describe aquí el próximo cambio.* |
+| **v1.10** | 2026-12-24 | [FTV-v1.10.apk](../../releases/latest) | Menú D-Pad, caché local, categoría Facebook Live y ticker RSS de Cooperativa (20 titulares). |
 
-> **Nota de instalación:** En Android TV / Chromecast con Google TV, activa la opción de instalar aplicaciones desde fuentes desconocidas para tu explorador de archivos o usa **ADB** (`adb install -r FTV-v1.0.0.apk`).
+> **Nota de instalación:** En Android TV / Chromecast con Google TV, activa la opción de instalar aplicaciones desde fuentes desconocidas para tu explorador de archivos o usa **ADB** (`adb install -r FTV-v1.10.apk`).
 
 ## Uso de `canales.json`
 La aplicación consume automáticamente este archivo desde GitHub Pages:
