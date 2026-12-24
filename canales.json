@@ -1,25 +1,5 @@
 {
   "youtube": [
-    {
-      "nombre": "TVN",
-      "url": "https://www.youtube.com/@TVNChile/live"
-    },
-    {
-      "nombre": "Mega",
-      "url": "https://www.youtube.com/@MegaOficial/live"
-    },
-    {
-      "nombre": "CHV",
-      "url": "https://www.youtube.com/@chilevision/live"
-    },
-    {
-      "nombre": "Canal 13",
-      "url": "https://www.youtube.com/@canal13cl/live"
-    },
-    {
-      "nombre": "Cronica TV",
-      "url": "https://www.youtube.com/@cronicatv/streams"
-    }
   ],
   "web": [
     {
@@ -28,14 +8,8 @@
       "referer": "https://www.contivision.cl/"
     },
     {
-      "nombre": "Abajo'e la Línea TV",
-      "url": "https://abajoelalinea.cl/#envivo",
-      "referer": "https://abajoelalinea.cl/"
-    },
-    {
-      "nombre": "Canal 30 Loncomilla",
-      "url": "https://tv.tustreaming.cl/player.php?id=canal30loncomilla",
-      "referer": "https://canal30.cl/"
+      "nombre": "Viejito Pascuero",
+      "url": "https://santatracker.google.com/intl/es/"
     }
   ],
   "m3u8": [
@@ -157,13 +131,5 @@
     }
   ],
   "facebook": [
-    {
-      "nombre": "Carlbuco",
-      "url": "https://www.facebook.com/MunicipalidadCalbuco/videos/1163628019786543"
-    },
-    {
-      "nombre": "Fiesta Cerveza Jumbel",
-      "url": "https://www.facebook.com/Juntos.Telelevision/videos/1196758112884394"
-    }
   ]
 }
